@@ -21,3 +21,10 @@ This repository is created for my ICT weekly lab practical activities.
 - GitHub
 - Markdown
 - Web Browser
+
+## Weekly Lab Progress
+
+- Week 1: Introduction to ICT.
+- Week 2: Introduction to GitHub.
+- Week 3: Learning repositories, branches, and commits.
+
